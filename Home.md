@@ -2,13 +2,13 @@ Welcome to the karutaproject wiki!
 
 **Progress toward graduation from incubation under the Apereo Foundation:**
 
- Licensing: One CCLA and one ICLA awaiting success with Karuta 1.1 at Kyoto University
+Licensing: One CCLA and one ICLA awaiting success with Karuta 1.1 at Kyoto University
 
- Trademarking in USA
+Trademarking in USA
 
    * US PTO has the material. Expect completion by November 2015.
 
- Karuta Portfolio Community
+Karuta Portfolio Community
 
    *  Differentiate from Apereo Portfolio Community
 
@@ -18,7 +18,7 @@ Welcome to the karutaproject wiki!
 
     * Clarify voting practices
 
- Smooth and transparent use of GitHub
+Smooth and transparent use of GitHub
 
     * More documentation of current release (Karuta 1.1)
 
