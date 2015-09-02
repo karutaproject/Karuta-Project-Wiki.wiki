@@ -24,7 +24,7 @@ Smooth and transparent use of GitHub
 
    *  Need more functional documentation
 
-   *  Quick get started guide
+    * Quick get started guide
 
     * White paper on Karuta
 
