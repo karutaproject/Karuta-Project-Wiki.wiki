@@ -6,7 +6,7 @@ Welcome to the karutaproject wiki!
 
  Trademarking in USA
 
-    * US PTO has the material. Expect completion by November 2015. Looks good for now.
+    * US PTO has the material. Expect completion by November 2015.
 
  Karuta Portfolio Community
 
