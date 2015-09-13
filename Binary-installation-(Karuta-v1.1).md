@@ -46,4 +46,4 @@ cp /path/to/configKaruta.properties /path/to/apache-tomcat/karuta-backend_config
 cp *.war /path/to/apache-tomcat/webapps/.
 ```
 6. Start Tomcat
-7. Visit http://yourServer:8080/karuta and log in as root with password mati.
+7. Use your web browser to visit http://yourServer:8080/karuta and log in as root with password mati.
