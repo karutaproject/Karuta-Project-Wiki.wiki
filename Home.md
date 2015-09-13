@@ -2,49 +2,25 @@ Welcome to the karutaproject wiki!
 
 **Progress toward graduation from incubation under the Apereo Foundation:**
 
-Licensing: One CCLA and one ICLA awaiting success with Karuta 1.1 at Kyoto University
-
-Trademarking in USA
-
-   * US PTO has the material. Expect completion by November 2015.
-
-Karuta Portfolio Community
-
-   *  Differentiate from Apereo Portfolio Community
-
-   *  Need North American adopters and/or partners
-
-   *  Need to build out Karuta use cases
-
-    * Clarify voting practices
-
-Smooth and transparent use of GitHub
-
-    * More documentation of current release (Karuta 1.1)
-
-   *  Need more functional documentation
-
-    * Quick get started guide
-
-    * White paper on Karuta
-
-    * How to find and use the designer manual
-
- Improve release management with Karuta 1.2
-
-    * Stable and predictable process needed
-
- Issue tracking
-
- Public Relations
-
-    * Publicity regarding mailing lists or other clear communications channels
-
-    * Move our public communications over to the open lists, everything that is not confidential
-
-    * Future plans, directions and objectives articulated and accessible on website
-
-    * Project website current with instructions for installation and configuration
-
-
-
+* Licensing: One CCLA and one ICLA awaiting success with Karuta 1.1 at Kyoto University
+* Trademarking in USA
+  * US PTO has the material. Expect completion by November 2015.
+* Karuta Portfolio Community
+  * Differentiate from Apereo Portfolio Community
+  * Need North American adopters and/or partners
+  * Need to build out Karuta use cases
+  * Clarify voting practices
+* Smooth and transparent use of GitHub
+  * More documentation of current release (Karuta 1.1)
+  * Need more functional documentation
+  * Quick get started guide
+  * White paper on Karuta
+  * How to find and use the designer manual
+* Improve release management with Karuta 1.2
+  * Stable and predictable process needed
+* Issue tracking
+* Public Relations
+  * Publicity regarding mailing lists or other clear communications channels
+  * Move our public communications over to the open lists, everything that is not confidential
+  * Future plans, directions and objectives articulated and accessible on website
+  * Project website current with instructions for installation and configuration
