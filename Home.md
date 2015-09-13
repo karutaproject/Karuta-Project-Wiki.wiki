@@ -14,7 +14,7 @@ Welcome to the karutaproject wiki!
   * More documentation of current release (Karuta 1.1)
   * Need more functional documentation
   * Quick get started guide
-    * System requirements
+    * [Server Requirements (Karuta v1.1)](System-Requirements-(Karuta-v1.1))
       * Server
       * Client
     * Binary installation
