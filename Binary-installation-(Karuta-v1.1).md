@@ -1,3 +1,14 @@
+# Server Requirements
+1. Java version X or above
+2. Tomcat version 7 or required
+3. MySQL v 5.5 or greater is required
+
+## Client
+* Firefox v X or later
+* Chrome v Y or better
+* Safari v Z or better
+* Internet Explorer v X or better
+
 A complete Karuta installation includes the download an installation of three web application components:
 
 1.  [Fileserver](http://eportfolium.com/wardir/karuta-fileserver.war)
