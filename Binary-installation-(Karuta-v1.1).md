@@ -1,0 +1,38 @@
+A complete Karuta installation includes the download an installation of three web application components:
+
+1.  [Fileserver](http://eportfolium.com/wardir/karuta-fileserver.war)
+2.  [Backend](http://eportfolium.com/wardir/karuta-backend.war)
+3.  [Frontend](http://eportfolium.com/wardir/karuta.war)
+
+and setup and config files:
+
+1. [persistence_config.properties](http://eportfolium.com/wardir/persistence_config.properties)
+2. [configKaruta.properties](http://eportfolium.com/wardir/configKaruta.properties)
+3. [roleMap.properties](http://eportfolium.com/wardir/roleMap.properties)
+4. [karuta-backend.sql](http://eportfolium.com/wardir/karuta-backend.sql)
+
+Installing Karuta
+Tomcat 7 and MySQL 5.5 are recommended.
+
+1. Create a MySQL database for Karuta
+2. Import karuta-backend.sql in MySQL
+
+```mysql -u username -ppassword karuta < /path/to/karuta-backend.sql```
+
+3. Create a directory karuta-fileserver_config in the Tomcat root directory and copy persistence_config.properties inside
+```
+mkdir /path/to/apache-tomcat/karuta-fileserver_config
+cp /path/to/persistence_config.properties /path/to/apache-tomcat/karuta-backend_config/.
+```
+
+4. Create a directory karuta-backend_config in the Tomcat root directory and copy configKaruta.properties and roleMap.properties inside
+```
+mkdir /path/to/apache-tomcat/karuta-backend_config
+cp /path/to/configKaruta.properties /path/to/apache-tomcat/karuta-backend_config/.
+```
+5. Deploy the war files in the webapps directory.
+```
+cp *.war /path/to/apache-tomcat/webapps/.
+```
+6. Start Tomcat
+7. Type in a browser : http://yourServer/karuta and log in as root with password mati.
