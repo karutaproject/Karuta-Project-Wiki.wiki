@@ -15,9 +15,7 @@ Welcome to the karutaproject wiki!
   * Need more functional documentation
   * Quick get started guide
     * [Server Requirements (Karuta v1.1)](System-Requirements-(Karuta-v1.1))
-      * Server
-      * Client
-    * Binary installation
+    * [Binary installation (Karuta v1.1)](Binary installation (Karuta v1.1))
     * Development environment
   * White paper on Karuta
   * How to find and use the designer manual
