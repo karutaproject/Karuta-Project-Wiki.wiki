@@ -14,6 +14,11 @@ Welcome to the karutaproject wiki!
   * More documentation of current release (Karuta 1.1)
   * Need more functional documentation
   * Quick get started guide
+    * System requirements
+      * Server
+      * Client
+    * Binary installation
+    * Development environment
   * White paper on Karuta
   * How to find and use the designer manual
 * Improve release management with Karuta 1.2
