@@ -33,7 +33,7 @@ Tomcat 7 and MySQL 5.5 are recommended.
 3. Create a directory karuta-fileserver_config in the Tomcat root directory and copy persistence_config.properties inside
 ```
 mkdir /path/to/apache-tomcat/karuta-fileserver_config
-cp /path/to/persistence_config.properties /path/to/apache-tomcat/karuta-backend_config/.
+cp /path/to/persistence_config.properties /path/to/apache-tomcat/karuta-fileserver_config/.
 ```
 
 4. Create a directory karuta-backend_config in the Tomcat root directory and copy configKaruta.properties and roleMap.properties inside
