@@ -45,5 +45,8 @@ cp /path/to/configKaruta.properties /path/to/apache-tomcat/karuta-backend_config
 ```
 cp *.war /path/to/apache-tomcat/webapps/.
 ```
+5. Configure configKaruta.properties
+Set the karuta database name, username and password
+NEED CONFIG VALUES
 6. Start Tomcat
 7. Use your web browser to visit http://yourServer:8080/karuta and log in as root with password mati.
