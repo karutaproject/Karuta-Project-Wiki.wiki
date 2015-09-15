@@ -7,7 +7,7 @@
 * Firefox v X or later
 * Chrome v Y or better
 * Safari v Z or better
-* Internet Explorer v X or better
+* Internet Explorer 9 or better
 
 A complete Karuta installation includes the download an installation of three web application components:
 
