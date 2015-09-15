@@ -1,6 +1,6 @@
 Welcome to the karutaproject wiki!
 
-**Progress toward graduation from incubation under the Apereo Foundation:**
+**Remaining Tasks for Graduation from Incubation under the Apereo Foundation:**
 
 * Licensing: One CCLA and one ICLA awaiting success with Karuta 1.1 at Kyoto University
 * Trademarking in USA
