@@ -2,6 +2,7 @@
 1. Java version X or above
 2. Tomcat version 7 or required
 3. MySQL v 5.5 or greater is required
+4. Oracle v X or greater
 
 ## Browser
 * Firefox v X or later
