@@ -9,7 +9,7 @@
 * Safari v Z or better
 * Internet Explorer 9 or better
 
-A complete Karuta installation includes the download an installation of three web application components:
+A complete Karuta installation includes downloading an installation of three web application components:
 
 1.  [Fileserver](http://eportfolium.com/wardir/karuta-fileserver.war)
 2.  [Backend](http://eportfolium.com/wardir/karuta-backend.war)
