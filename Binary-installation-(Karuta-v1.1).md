@@ -23,7 +23,7 @@ and setup and config files:
 3. [roleMap.properties](http://eportfolium.com/wardir/roleMap.properties)
 4. [karuta-backend.sql](http://eportfolium.com/wardir/karuta-backend.sql)
 
-Installing Karuta
+Installing 
 Tomcat 7 and MySQL 5.5 are recommended.
 
 1. Create a MySQL database for Karuta
