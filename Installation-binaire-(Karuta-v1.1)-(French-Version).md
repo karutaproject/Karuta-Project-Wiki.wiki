@@ -1,13 +1,13 @@
 # Pré-requis serveur
-1. Java version X ou supérieur
+1. Java version 6 ou supérieur
 2. Tomcat version 7 ou supérieur
 3. MySQL v 5.5 ou supérieur
-4. Oracle v X ou supérieur
+4. Oracle v 11g ou supérieur
 
 ## Browser
-* Firefox v X ou supérieur
-* Chrome v Y ou supérieur
-* Safari v Z ou supérieur
+* Firefox v 40 ou supérieur
+* Chrome v 44 ou supérieur (comportement particulier pour quelques fonctions)
+* Safari v 7 ou supérieur
 * Internet Explorer 9 ou supérieur
 
 L'installation complète de Karuta se fait en installant 3 applications web :
