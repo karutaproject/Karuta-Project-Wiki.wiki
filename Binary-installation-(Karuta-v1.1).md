@@ -1,13 +1,13 @@
 # Server Requirements
-1. Java version X or above
-2. Tomcat version 7 or required
+1. Java version 6 or above
+2. Tomcat version 7 or above required
 3. MySQL v 5.5 or greater is required
-4. Oracle v X or greater
+4. Oracle v 11g or greater
 
 ## Browser
-* Firefox v X or later
-* Chrome v Y or better
-* Safari v Z or better
+* Firefox v 40 or later
+* Chrome v 44 or better (it have some functionality quirks)
+* Safari v 7 or better
 * Internet Explorer 9 or better
 
 A complete Karuta installation includes downloading an installation of three web application components:
