@@ -10,6 +10,7 @@
 * Safari v 7 or better
 * Internet Explorer 9 or better
 
+#Installing 
 A complete Karuta installation includes downloading an installation of three web application components:
 
 1.  [Fileserver](http://eportfolium.com/wardir/karuta-fileserver.war)
@@ -23,7 +24,6 @@ and setup and config files:
 3. [roleMap.properties](http://eportfolium.com/wardir/roleMap.properties)
 4. [karuta-backend.sql](http://eportfolium.com/wardir/karuta-backend.sql)
 
-#Installing 
 Tomcat 7 and MySQL 5.5 are recommended.
 
 1. Create a MySQL database for Karuta
