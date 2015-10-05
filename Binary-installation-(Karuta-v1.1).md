@@ -4,7 +4,7 @@
 3. MySQL v 5.5 or greater is required
 4. Oracle v 11g or greater
 
-## Browser
+# Browser
 * Firefox v 40 or later
 * Chrome v 44 or better (it have some functionality quirks)
 * Safari v 7 or better
@@ -23,7 +23,7 @@ and setup and config files:
 3. [roleMap.properties](http://eportfolium.com/wardir/roleMap.properties)
 4. [karuta-backend.sql](http://eportfolium.com/wardir/karuta-backend.sql)
 
-Installing 
+#Installing 
 Tomcat 7 and MySQL 5.5 are recommended.
 
 1. Create a MySQL database for Karuta
