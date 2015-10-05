@@ -20,6 +20,8 @@ Welcome to the karutaproject wiki!
   * How to find and use the designer manual
 * Improve release management with Karuta 1.2
   * Stable and predictable process needed
+  * Karuta 1.2 - projected release date Oct 2015 - link to release goals, designs, etc.
+  * Karuta 1.3 - projected release date ????? - link to release goals, designs, etc.
 * Improve and practice issue tracking
 * Public Relations
   * Publicity regarding mailing lists or other clear communications channels
