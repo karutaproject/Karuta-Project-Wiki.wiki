@@ -1,10 +1,10 @@
-# Pré-requis serveur
+## Pré-requis serveur
 1. Java version 6 ou supérieur
 2. Tomcat version 7 ou supérieur
 3. MySQL v 5.5 ou supérieur
 4. Oracle v 11g ou supérieur
 
-# Pré-requis serveur
+## Pré-requis serveur
 1. CPU: Intel Xeon X3460 (2.80GHz)
 2. RAM: 12GB
 3. HDD: 1TB
