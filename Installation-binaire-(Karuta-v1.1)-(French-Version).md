@@ -4,7 +4,7 @@
 3. MySQL v 5.5 ou supérieur
 4. Oracle v 11g ou supérieur
 
-## Pré-requis serveur
+## Pré-requis matériel de serveur
 1. CPU: Intel Xeon X3460 (2.80GHz)
 2. RAM: 12GB
 3. HDD: 1TB
