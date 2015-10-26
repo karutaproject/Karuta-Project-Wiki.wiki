@@ -4,11 +4,11 @@
 3. MySQL v 5.5 or greater is required
 4. Oracle v 11g or greater
 
-#Recommended Server Hardware Requirements
-CPU: Intel Xeon X3460 (2.80GHz)
-RAM: 12GB
-HDD: 1TB
-Ubuntu 64bits.
+# Server Hardware Requirements
+1. CPU: Intel Xeon X3460 (2.80GHz)
+2. RAM: 12GB
+3. HDD: 1TB
+4. Ubuntu 64bits.
 
 # Browser
 * Firefox v 40 or later
