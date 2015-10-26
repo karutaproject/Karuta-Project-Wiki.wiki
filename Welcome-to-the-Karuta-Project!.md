@@ -9,6 +9,7 @@ Developers at the meeting did an extensive code review and some additional perfo
 Functional team members at the meeting worked on new terminology to differentiate Karuta portfolios from rubrics, portfolio components, dashboards, reports, and batch files. In addition, a simple use cases with an accompanying workbook is being designed to feature on the admin welcome page in order to provide direction to new Karuta designers. The functional team also documented current use cases for improved communication on the project website and use in conference presentations on Karuta.
 
 
+
 **Karuta Project Priority List for 2015-16**
 
 * Complete the Apereo Foundation incubation process.
