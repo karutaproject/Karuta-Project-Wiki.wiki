@@ -1,6 +1,6 @@
 **Welcome to the Karuta Project Wiki!**
 
-*Update from the Fall 2015 Karuta Meeting in Montréal*
+**Update from the Fall 2015 Karuta Meeting in Montréal**
 
 Members of the Karuta Project team met at HEC Montréal September 28 to October 1, 2015. At our meeting we finalized progress toward graduating from Apereo incubation with our two Apereo mentors, Ian Dolphin and Jaeques Koeman. We also increased the visibility of Karuta in the French-speaking world through a presentation by Jacques Raynauld and Eric Giraudin at the Higher Education in the Era of Open Source: Sharing the Experiences of France and Quebec Internationally conference that took place in Montreal on Friday, October 2.
 
