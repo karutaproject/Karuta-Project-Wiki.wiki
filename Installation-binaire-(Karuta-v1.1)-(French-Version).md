@@ -54,4 +54,4 @@ cp *.war /path/to/apache-tomcat/webapps/.
 Définir les paramètres de base de données : name, username et password
 CONFIGURATION DE PARAMETRES A FAIRE
 7. Démarrer Tomcat
-8. Ouvrir un navigateur web et aller à l'adresse http://yourServer:8080/karuta and se connecter avec le login root et le mot de passe mati.
+8. Ouvrir un navigateur web et aller à l'adresse http://yourServer:8080/karuta et se connecter avec le login root et le mot de passe mati.
