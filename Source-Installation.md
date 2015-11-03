@@ -7,6 +7,10 @@ git clone git@github.com:karutaproject/karuta-frontend.git
 
 Import as existing maven project in Eclipse
 Point to directory project
+Check in the properties of those projects, item "Deployment Assembly" should look like this for karuta-backend and karuta-fileserver
+[[ images/java_assembly.png ]]
+And this for karuta-frontend
+[[ images/html_assembly.png ]]
 
 Some complaining about Oracle
 Either remove the dependency from the pom.xml or download the file at http://www.oracle.com/technetwork/database/enterprise-edition/jdbc-112010-090769.html
