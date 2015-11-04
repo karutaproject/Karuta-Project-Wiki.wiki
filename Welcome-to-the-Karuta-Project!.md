@@ -1,3 +1,12 @@
+**Karuta Graduates from Incubation by the Apereo Foundation**
+
+On October 27, 2015, the Karuta project received the following message from Ian Dolphin, Executive Director of the Apereo Foundation.
+
+"Congratulations - the Apereo Board unanimously approved Karuta graduating the Apereo incubation process, and thanked the project for all the hard work you're doing."
+ 
+**CELEBRATE!**
+
+
 **Update from the Fall 2015 Karuta Meeting in Montréal**
 
 Members of the project team for the Karuta Open Source Portfolio met at HEC Montréal in Montréal, Canada, September 28 to October 1, 2015. At our meeting we worked with our Apereo mentors, Ian Dolphin and Jaeques Koeman, to finalize progress toward graduating from Apereo incubation. We also increased the visibility of Karuta in the French-speaking world through a presentation by Jacques Raynauld and Eric Giraudin at the “Higher Education in the Era of Open Source: Sharing the Experiences of France and Quebec Internationally” conference that took place in Montréal on Friday, October 2.
