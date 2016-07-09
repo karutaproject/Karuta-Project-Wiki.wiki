@@ -1,1 +1,1 @@
-[Link to the workbook](https://github.com/karutaproject/karuta-templates/tree/master/Workbook1)
+Workbooks have been moved to karutaproject/templates
